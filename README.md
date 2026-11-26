@@ -4,3 +4,14 @@ Click the links below to view or download the PDF.
 
 ### [Core Java Roadmap](corejava_learning_structure/Core_Java_21_Freshers_Roadmap.pdf)
 
+## Core Java Notes links below
+
+1. [Introduction Notes ](core_java_material/1_Introduction.pdf)  
+
+2. [Datatypes Variables Typecasting ](core_java_material/2_datatypes_vars.pdf)  
+
+3. [String Concatenation and Operators ](core_java_material/3_StringConcat_Operators.pdf)  
+
+4. [Bitwise Operators ](core_java_material/4_Bitwise_Operators.pdf)  
+
+5. [Conditional Statements ](core_java_material/5_Conditional_stats.pdf)
