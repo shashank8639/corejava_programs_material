@@ -14,4 +14,6 @@ Click the links below to view or download the PDF.
 
 4. [Bitwise Operators ](core_java_material/4_Bitwise_Operators.pdf)  
 
-5. [Conditional Statements ](core_java_material/5_Conditional_stats.pdf)
+5. [Conditional Statements ](core_java_material/5_Conditional_stats.pdf)  
+
+6. [Looping Statements ](core_java_material/6_Loops_Notes.pdf)  
