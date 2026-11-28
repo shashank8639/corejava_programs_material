@@ -17,3 +17,5 @@ Click the links below to view or download the PDF.
 5. [Conditional Statements ](core_java_material/5_Conditional_stats.pdf)  
 
 6. [Looping Statements ](core_java_material/6_Loops_Notes.pdf)  
+
+7. [Nested Statements(Conditionals & Loops) ](core_java_material/7_Nested_Statements_&_Star_Patterns.pdf)
