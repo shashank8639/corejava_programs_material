@@ -15,7 +15,12 @@ Click the links below to view or download the PDF.
 4. [Bitwise Operators ](core_java_material/4_Bitwise_Operators.pdf)  
 
 5. [Conditional Statements ](core_java_material/5_Conditional_stats.pdf)  
+    [Programs](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/basics/conditional)
 
 6. [Looping Statements ](core_java_material/6_Loops_Notes.pdf)  
 
 7. [Nested Statements(Conditionals & Loops) ](core_java_material/7_Nested_Statements_&_Star_Patterns.pdf)
+    [Programs](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/basics/loops/patterns)
+
+8. [=== ATM Simulation Program ===](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/basics/atm_simulation)
+   [=== ATM Simulation Psuedo Code Flow diagram ===](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/basics/atm_simulation/ATM_Simulation_Program_Flowchart.png)
