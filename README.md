@@ -23,4 +23,9 @@ Click the links below to view or download the PDF.
     [Programs](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/basics/loops/patterns)
 
 8. [=== ATM Simulation Program ===](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/basics/atm_simulation)  
-   [=== ATM Simulation Psuedo Code Flow diagram ===](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/basics/atm_simulation/ATM_Simulation_Program_Flowchart.png)
+   [=== ATM Simulation Psuedo Code Flow diagram ===](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/basics/atm_simulation/ATM_Simulation_Program_Flowchart.png)  
+
+9. [Star Pattern Programming ](core_java_material/8_Star_Patterns_Programming_Notes.pdf)  
+
+### Assignment Dec 1st, Tuesday
+10. [Star Pattern Programming Assignment](core_java_material/9_Star_Pattern_Assignment.pdf)
