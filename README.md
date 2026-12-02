@@ -28,4 +28,6 @@ Click the links below to view or download the PDF.
 9. [Star Pattern Programming ](core_java_material/8_Star_Patterns_Programming_Notes.pdf)  
 
 ### Assignment Dec 1st, Tuesday
-10. [Star Pattern Programming Assignment](core_java_material/9_Star_Pattern_Assignment.pdf)
+10. [Star Pattern Programming Assignment](core_java_material/9_Star_Pattern_Assignment.pdf)  
+
+11. [Number Patterns Programming](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/basics/loops/number/patterns)

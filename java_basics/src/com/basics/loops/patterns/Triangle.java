@@ -1,6 +1,5 @@
 package com.basics.loops.patterns;
 
-import java.util.Iterator;
 
 public class Triangle {
 
