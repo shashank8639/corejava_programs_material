@@ -31,3 +31,13 @@ Click the links below to view or download the PDF.
 10. [Star Pattern Programming Assignment](core_java_material/9_Star_Pattern_Assignment.pdf)  
 
 11. [Number Patterns Programming](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/basics/loops/number/patterns)
+
+### 4 Dec Friday Methods
+12. [Methods](core_java_material/10_Methods_Notes.pdf)  
+
+### 5 Dec Saturday Methods
+12. [Methods Problems](core_java_material/11_Methods_Problems_and_Arrays.pdf)  
+ [Methods 1 Programming](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/basics/methods)  
+ [Methods 2 Programming](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/basics/methods/problems)  
+ [Methods 3 Programming](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/basics/return_type/method)  
+
