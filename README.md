@@ -44,10 +44,10 @@ Click the links below to view or download the PDF.
  [Methods 3 Programming](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/basics/return_type/method)  
 
 ### 6 Dec 
-13. [ Static Members](core_java_material/12_Static_Members_Notes_and_Assignment.pdf)  
+13. [ Static Members Notes ](core_java_material/12_Static_Members_Notes_and_Assignment.pdf)  
 
 ### 8 Dec 
-14. [Non-static Members ](core_java_material/13_Non-static_Members_Notes_and_Assignment.pdf)   
+14. [Non-static Members Notes ](core_java_material/13_Non-static_Members_Notes_and_Assignment.pdf)   
 
 ### 9 Dec static programs
 15. [Static Programs ](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/basics/static_mem)
