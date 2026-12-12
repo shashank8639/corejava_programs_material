@@ -52,3 +52,6 @@ Click the links below to view or download the PDF.
 ### 9 Dec static programs
 15. [Static Programs ](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/basics/static_mem)
 16. [Method Overloading ](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/basics/methods)  
+
+### Dec 11th Friday OOP
+17. [OOP introduction notes](core_java_material/14_OOP_Notes.pdf)  
