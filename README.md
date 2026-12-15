@@ -58,3 +58,9 @@ Click the links below to view or download the PDF.
 
 ### Dec 15th
 18. [Constructors with Assignments](core_java_material/15_Constructors_Notes.pdf)  
+
+## Arrays Easy
+[Arrays Easy ](corejava_learning_structure/Easy_Java_Array_100_Questions.pdf)  
+
+## Arrays Medium
+[Arrays Medium ](corejava_learning_structure/Medium_Java_Array_130_Questions.pdf)  
