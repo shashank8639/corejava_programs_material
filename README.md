@@ -55,3 +55,6 @@ Click the links below to view or download the PDF.
 
 ### Dec 11th Friday OOP
 17. [OOP introduction notes](core_java_material/14_OOP_Notes.pdf)  
+
+### Dec 15th
+18. [Constructors with Assignments](core_java_material/15_Constructors_Notes.pdf)  
