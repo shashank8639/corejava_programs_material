@@ -67,4 +67,8 @@ Click the links below to view or download the PDF.
 
 ## Bank Project [classes, constructor, objects] 17 Dec Thurs
 [Bank Project code ](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/oops/bank_simulation)  
-[Bank Simulation Working Flow ](core_java_material/16_Bank_Simulation_Project.pdf)  
+[Bank Simulation Working Flow ](core_java_material/16_Bank_Simulation_Project.pdf)   
+
+# Bank Project Assignment (Deadline 22 Dec Submit ur GitHub code or screenshot of output)
+[Bank Simulation Project Assigment ](core_java_material/Bank_Simulation_Assignment_Admin_Panel.pdf)   
+
