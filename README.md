@@ -72,3 +72,5 @@ Click the links below to view or download the PDF.
 # Bank Project Assignment (Deadline 22 Dec Submit ur GitHub code or screenshot of output)
 [Bank Simulation Project Assigment ](core_java_material/Bank_Simulation_Assignment_Admin_Panel.pdf)   
 
+### Dec 18th Friday
+18. [Encapsulation](core_java_material/17_Encapsulation_Notes.pdf)  
