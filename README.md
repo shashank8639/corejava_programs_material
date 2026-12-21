@@ -74,3 +74,13 @@ Click the links below to view or download the PDF.
 
 ### Dec 18th Friday
 18. [Encapsulation](core_java_material/17_Encapsulation_Notes.pdf)  
+
+## Student Marks Management System – Mini Project (Assignment)
+
+**Submission Deadline:** 26 December 2026
+
+19. [Student Marks Management – Problem Statement & Requirements](core_java_material/Student_Marks_Management_Assignment.pdf)  
+
+## 21 Dec Monday
+20. [Has - A relationship notes](core_java_material/18_HAS_A_Relationship_Notes.pdf)  
+[Code ](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/oops/has_a)    
