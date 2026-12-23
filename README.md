@@ -93,6 +93,7 @@ assignments and practical projects, organized according to the course timeline.
 | 17 Dec 2026 | Thursday | Bank Simulation Project – Classes, Objects & Constructors | [Project Code](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/oops/bank_simulation) |
 | 18 Dec 2026 | Friday | Encapsulation | [PDF Notes](core_java_material/17_Encapsulation_Notes.pdf) |
 | 21 Dec 2026 | Monday | HAS-A Relationship | [PDF Notes](core_java_material/18_HAS_A_Relationship_Notes.pdf) · [Source Code](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/oops/has_a) |
+| 23 Dec 2026 | Monday | (Composition) HAS-A Relationship | [PDF Notes](core_java_material/19_Composition_Notes.pdf) · [Source Code](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/oops/composition_hasa) |
 
 ---
 
@@ -212,4 +213,4 @@ and implementation requirements.
 
 ---
 
-**Last Updated:** 21 December 2026
+**Last Updated:** 23 December 2026
