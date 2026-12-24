@@ -95,8 +95,8 @@ assignments and practical projects, organized according to the course timeline.
 | 21 Dec 2026 | Monday | HAS-A Relationship | [PDF Notes](core_java_material/18_HAS_A_Relationship_Notes.pdf) · [Source Code](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/oops/has_a) |
 | 23 Dec 2026 | Wednesday | (Composition) HAS-A Relationship | [PDF Notes](core_java_material/19_Composition_Notes.pdf) · [Source Code](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/oops/composition_hasa) |
 | 24 Dec 2026 | Thursday | Inheritance (Is-A) | [PDF Notes](core_java_material/20_Inheritance_and_Constructor_Chaining.pdf) · [Source Code](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/oops/composition_hasa) |
-| 24 Dec 2026 | Thursday | Constructor_chaining (this call) | · [Source Code](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/oops/construct/this_call) |
-| 24 Dec 2026 | Thursday | Constructor_chaining (super call) | · [Source Code](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/oops/construct/super_call) |
+| 24 Dec 2026 | Thursday | Constructor_chaining (this call) | · [Source Code](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/oops/constrct/this_call) |
+| 24 Dec 2026 | Thursday | Constructor_chaining (super call) | · [Source Code](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/oops/constrct/super_call) |
 | 24 Dec 2026 | Thursday | Method Overriding (Inheritance) | [PDF Notes](core_java_material/21_TypeCast_Reference_Method_Overriding_Polymorphism.pdf) |
 | 24 Dec 2026 | Thursday | Method Overriding (Inheritance) | · [Source Code](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/inheritance/methods) |
 
