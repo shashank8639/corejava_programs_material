@@ -99,6 +99,9 @@ assignments and practical projects, organized according to the course timeline.
 | 24 Dec 2026 | Thursday | Constructor_chaining (super call) | · [Source Code](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/oops/constrct/super_call) |
 | 24 Dec 2026 | Thursday | Method Overriding (Inheritance) | [PDF Notes](core_java_material/21_TypeCast_Reference_Method_Overriding_Polymorphism.pdf) |
 | 24 Dec 2026 | Thursday | Method Overriding (Inheritance) | · [Source Code](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/inheritance/methods) |
+| 25 Dec 2026 | Friday | Abstraction (abstract and interface) | [PDF Notes](core_java_material/22_Abstraction_Interfaces_and_Downcasting.pdf) |
+| 25 Dec 2026 | Friday | Example code of Subclass,Narrow Reference | · [Source Code](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/inheritance/part2_methods) |
+| 25 Dec 2026 | Friday | Example code of Abstraction | · [Source Code](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/abstraction) |
 
 ---
 
