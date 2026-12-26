@@ -1,4 +1,3 @@
- 
 # ☕ Core Java – Learning Materials & Documentation
 
 A structured collection of Core Java notes, programming examples,
@@ -21,6 +20,7 @@ assignments and practical projects, organized according to the course timeline.
 - [Methods & Programming](#-module-3-methods--programming)
 - [Static & Non-static Members](#-module-4-static--non-static-members)
 - [Object-Oriented Programming](#-module-5-object-oriented-programming)
+- [Exception Handling & Java Libraries](#-module-6-exception-handling--java-libraries)
 - [Array Programming](#-array-programming-practice)
 - [Practical Projects](#-practical-projects)
 - [Assignments & Submission Deadlines](#-assignments--submission-deadlines)
@@ -102,6 +102,13 @@ assignments and practical projects, organized according to the course timeline.
 | 25 Dec 2026 | Friday | Abstraction (abstract and interface) | [PDF Notes](core_java_material/22_Abstraction_Interfaces_and_Downcasting.pdf) |
 | 25 Dec 2026 | Friday | Example code of Subclass,Narrow Reference | · [Source Code](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/inheritance/part2_methods) |
 | 25 Dec 2026 | Friday | Example code of Abstraction | · [Source Code](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/abstraction) |
+
+---
+
+## 📘 Module 6: Exception Handling & Java Libraries
+
+| Date | Day | Topics Covered | Resources |
+| :--- | :--- | :--- | :--- |
 | 26 Dec 2026 | Saturday | Exception and Exception Handling | [PDF Notes](core_java_material/23_Exception_Handling_Notes.pdf) |
 | 26 Dec 2026 | Saturday | Example code of Exceptions | · [Source Code](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/exceptions) |
 
@@ -223,4 +230,4 @@ and implementation requirements.
 
 ---
 
-**Last Updated:** 25 December 2026
+**Last Updated:** 26 December 2026
