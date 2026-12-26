@@ -102,6 +102,8 @@ assignments and practical projects, organized according to the course timeline.
 | 25 Dec 2026 | Friday | Abstraction (abstract and interface) | [PDF Notes](core_java_material/22_Abstraction_Interfaces_and_Downcasting.pdf) |
 | 25 Dec 2026 | Friday | Example code of Subclass,Narrow Reference | · [Source Code](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/inheritance/part2_methods) |
 | 25 Dec 2026 | Friday | Example code of Abstraction | · [Source Code](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/abstraction) |
+| 26 Dec 2026 | Saturday | Exception and Exception Handling | [PDF Notes](core_java_material/23_Exception_Handling_Notes.pdf) |
+| 26 Dec 2026 | Saturday | Example code of Exceptions | · [Source Code](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/exceptions) |
 
 ---
 
