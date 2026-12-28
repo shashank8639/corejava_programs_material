@@ -21,6 +21,7 @@ assignments and practical projects, organized according to the course timeline.
 - [Static & Non-static Members](#-module-4-static--non-static-members)
 - [Object-Oriented Programming](#-module-5-object-oriented-programming)
 - [Exception Handling & Java Libraries](#-module-6-exception-handling--java-libraries)
+- [Project using OOP](#-Project-using-OOP-and-exception-exception-handling)
 - [Array Programming](#-array-programming-practice)
 - [Practical Projects](#-practical-projects)
 - [Assignments & Submission Deadlines](#-assignments--submission-deadlines)
@@ -111,6 +112,17 @@ assignments and practical projects, organized according to the course timeline.
 | :--- | :--- | :--- | :--- |
 | 26 Dec 2026 | Saturday | Exception and Exception Handling | [PDF Notes](core_java_material/23_Exception_Handling_Notes.pdf) |
 | 26 Dec 2026 | Saturday | Example code of Exceptions | · [Source Code](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/exceptions) |
+
+---
+
+---
+
+## 📘 Module 7: Project using OOP and exception,exception handling
+
+| Date | Day | Topics Covered | Resources |
+| :--- | :--- | :--- | :--- |
+| 28 Dec 2026 | Monday | Layered Architecture | [PDF Notes](core_java_material/24_Core_Java_Layered_Architecture_Notes.pdf) |
+| 26 Dec 2026 | Monday | Code | · [Source Code](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/core) |
 
 ---
 
