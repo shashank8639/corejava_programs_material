@@ -1,4 +1,4 @@
-package com.core.bank_project;
+package com.core2.bank_project;
 
 import java.util.jar.Attributes.Name;
 
