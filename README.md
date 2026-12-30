@@ -166,6 +166,9 @@ responsibilities are distributed across multiple classes.
 | :--- | :--- | :--- | :--- | :--- |
 | 28 Dec 2026 | Monday | Layered Architecture – Part 1 | [PDF Notes](core_java_material/24_Core_Java_Layered_Architecture_Notes.pdf) | [Project Code](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/core) |
 | 29 Dec 2026 | Tuesday | Layered Architecture – Part 2: Login, Registration & Admin Flow | [PDF Notes](core_java_material/25_Core_Java_Bank_Project_Architecture_Part_2.pdf) | [Project Code](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/core2) |
+| 29 Dec 2026 | Tuesday | Layered Architecture – Part 3: Implemented Login, Registration & Admin Flow | [PDF Notes](core_java_material/25_Core_Java_Bank_Project_Architecture_Part_2.pdf) | [Project Code](https://github.com/shashank8639/corejava_programs_material/tree/main/java_basics/src/com/core3) |
+
+---
 
 ### Application Architecture
 
